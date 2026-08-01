@@ -2,7 +2,7 @@
 
 FactoryIQ is a full-stack smart-manufacturing dashboard that combines live telemetry, OEE analytics, predictive maintenance, quality intelligence, production optimization, energy forecasting, inventory purchasing, reports, audit trails, and a factory-data assistant.
 
-**Live deployment:** `https://factoryiq-live.vercel.app`
+**Live deployment:** [Open FactoryIQ](https://shivam-factoryiq-codercatchers.vercel.app)
 
 ## What this repository contains
 
