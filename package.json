@@ -1,0 +1,16 @@
+{
+  "name": "factoryiq-manufacturing-intelligence",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "FactoryIQ AI-powered manufacturing intelligence and optimization platform",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "export:ui": "node scripts/export-ui.mjs",
+    "check": "node --check lib/patch-release.js && node --check api/index.js && node --check api/ml.js && node --check api/health.js && node --check scripts/export-ui.mjs && node --check tests/smoke.mjs",
+    "test:smoke": "node tests/smoke.mjs"
+  }
+}
