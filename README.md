@@ -1,6 +1,6 @@
 # FactoryIQ — AI-Powered Manufacturing Intelligence & Optimization
 
-FactoryIQ is a full-stack smart-manufacturing dashboard that combines live telemetry, OEE analytics, predictive maintenance, quality intelligence, production optimization, energy forecasting, inventory purchasing, reports, audit trails, and a factory-data assistant.
+FactoryIQ is  a full-stack smart-manufacturing dashboard that combines live telemetry, OEE analytics, predictive maintenance, quality intelligence, production optimization, energy forecasting, inventory purchasing, reports, audit trails, and a factory-data assistant.
 
 **Live deployment:** [Open FactoryIQ](https://shivam-factoryiq-codercatchers.vercel.app)
 
